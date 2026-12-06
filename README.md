@@ -10,10 +10,10 @@
 
 <p align="center">
   <a href="https://github.com/saudademjj/drizzle-migration-guard/releases">
-    <img src="https://img.shields.io/github/v/release/saudademjj/drizzle-migration-guard?display_name=tag" alt="GitHub Release" />
+    <img src="https://img.shields.io/github/v/release/saudademjj/drizzle-migration-guard?display_name=tag&style=flat-square" alt="GitHub Release" />
   </a>
   <a href="https://github.com/saudademjj/drizzle-migration-guard/releases">
-    <img src="https://img.shields.io/badge/action-v1-0ea5e9" alt="Action version" />
+    <img src="https://img.shields.io/badge/action-v1-0ea5e9?style=flat-square" alt="Action version" />
   </a>
 </p>
 

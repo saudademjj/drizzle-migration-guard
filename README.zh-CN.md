@@ -9,11 +9,27 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/saudademjj/drizzle-migration-guard/releases">
+    <img src="https://img.shields.io/github/v/release/saudademjj/drizzle-migration-guard?display_name=tag&style=flat-square" alt="GitHub Release" />
+  </a>
+  <a href="https://github.com/saudademjj/drizzle-migration-guard/releases">
+    <img src="https://img.shields.io/badge/action-v1-0ea5e9?style=flat-square" alt="Action version" />
+  </a>
+</p>
+
+<p align="center">
   <a href="./README.md">English</a> · <strong>简体中文</strong>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/saudademjj/drizzle-migration-guard/main/docs/hero.svg" alt="drizzle-migration-guard hero" width="1100" />
+</p>
+
+<p align="center">
+  <a href="./CONTRIBUTING.md">贡献指南</a> ·
+  <a href="./SUPPORT.md">支持</a> ·
+  <a href="./SECURITY.md">安全策略</a> ·
+  <a href="./MAINTAINERS.md">维护者</a>
 </p>
 
 `drizzle-migration-guard` 包装了 `drizzle-kit check`，把原始报错整理成简短诊断，并在 migration 历史冲突时在 PR 下方留一条带修复步骤的评论。
@@ -32,7 +48,7 @@
 
 ## 这个项目解决什么问题
 
-Drizzle 自带 `drizzle-kit check`，但默认输出更偏底层工具日志。对 PR 审查来说，大家往往还需要自己判断：
+Drizzle 自带 `drizzle-kit check`，但默认输出偏向底层工具日志。在 PR 审查中，维护者仍需手动判断：
 
 - 哪个 config 触发了失败
 - 是 migration history collision，还是 config/dependency 问题

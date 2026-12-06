@@ -5,7 +5,7 @@
 <h1 align="center">drizzle-migration-guard</h1>
 
 <p align="center">
-  面向 Pull Request 的 Drizzle migration 冲突解释层。
+  在 Pull Request 里自动检测并解释 Drizzle migration 冲突。
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <img src="https://raw.githubusercontent.com/saudademjj/drizzle-migration-guard/main/docs/hero.svg" alt="drizzle-migration-guard hero" width="1100" />
 </p>
 
-`drizzle-migration-guard` 不是替代 Drizzle，而是把 `drizzle-kit check` 包装成更适合团队协作和代码评审的反馈层。
+`drizzle-migration-guard` 包装了 `drizzle-kit check`，把原始报错整理成简短诊断，并在 migration 历史冲突时在 PR 下方留一条带修复步骤的评论。
 
 ## 功能概览
 
@@ -38,7 +38,7 @@ Drizzle 自带 `drizzle-kit check`，但默认输出更偏底层工具日志。�
 - 是 migration history collision，还是 config/dependency 问题
 - 下一步该 pull、rebase、generate，还是先修配置
 
-这个 action 的目标就是把这些判断前置成更清晰的 PR 反馈。
+这个 action 会把这些判断直接写进 PR 评论和 Actions 摘要里。
 
 ## 快速开始
 

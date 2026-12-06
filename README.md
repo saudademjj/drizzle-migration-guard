@@ -48,7 +48,7 @@
 
 ## Why this exists
 
-Drizzle already ships `drizzle-kit check`, but the default output still makes reviewers jump between logs, local repro steps, and migration snapshots. This action adds the experience layer:
+Drizzle already ships `drizzle-kit check`, but raw CLI output still makes reviewers jump between CI logs, local repro steps, and migration snapshots. This action wraps it with PR feedback:
 
 - Auto-detects `drizzle.config.ts` in the working directory.
 - Skips itself when the PR does not touch Drizzle config, schema, or migration files.
